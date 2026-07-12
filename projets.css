@@ -1,0 +1,267 @@
+/* ===========================
+   PAGE PROJETS
+=========================== */
+
+.project-page{
+    width:90%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:40px;
+}
+
+/* HEADER */
+
+.project-header{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+}
+
+.project-header h1{
+    color:white;
+    font-size:40px;
+}
+
+.project-header p{
+    color:#94A3B8;
+    font-size:20px;
+}
+
+/* ===========================
+   GRILLE
+=========================== */
+
+.projects-grid{
+    width:100%;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    justify-items:center;
+}
+
+/* ===========================
+   CARTE PROJET
+=========================== */
+
+.project-card{
+    width:280px;
+    min-height:220px;
+    background:#111827;
+    border-radius:25px;
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    border:1px solid transparent;
+    transition:.3s;
+    overflow:hidden;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    border-color:#ADD0FF;
+}
+
+.project-card h2{
+    color:white;
+    font-size:26px;
+
+    overflow-wrap:break-word;
+    word-break:break-word;
+
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+}
+
+.project-tech{
+    color:#ADD0FF;
+    font-weight:600;
+    font-size:15px;
+
+    overflow-wrap:break-word;
+    word-break:break-word;
+
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+}
+
+.project-card p{
+    color:#94A3B8;
+    line-height:1.5;
+
+    overflow-wrap:break-word;
+    word-break:break-word;
+
+    display:-webkit-box;
+    -webkit-line-clamp:4;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+}
+
+/* ===========================
+   LIEN
+=========================== */
+
+.project-link{
+    margin-top:20px;
+    background:#ADD0FF;
+    color:#0B1120;
+    padding:14px 25px;
+    border-radius:12px;
+    text-align:center;
+    font-weight:700;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.project-link:hover{
+    background:white;
+    transform:translateY(-3px);
+}
+
+/* ===========================
+   BOUTON AJOUT
+=========================== */
+
+.add-course-button{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+
+    background:#ADD0FF;
+    color:#0B1120;
+
+    border:none;
+    border-radius:50px;
+
+    padding:18px 30px;
+
+    font-size:17px;
+    font-weight:700;
+
+    cursor:pointer;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+
+    transition:.3s;
+
+    z-index:50;
+}
+
+.add-course-button:hover{
+    background:white;
+    transform:translateY(-5px);
+}
+
+.add-project-button:hover{
+    background:white;
+    transform:translateY(-5px);
+}
+
+/* ===========================
+   TITRE MODAL
+=========================== */
+
+.project-modal-title{
+    color:white;
+    font-size:28px;
+    margin:0;
+    text-align:left !important;
+}
+
+/* ===========================
+   VISUALISATION PROJET
+=========================== */
+
+#project-title{
+    color:white;
+    font-size:42px;
+    margin:0;
+}
+
+#project-tech{
+    color:#ADD0FF;
+    font-size:20px;
+    font-weight:600;
+}
+
+#project-description{
+    color:#E5E7EB;
+    font-size:18px;
+    line-height:1.8;
+    white-space:pre-line;
+}
+
+/* ===========================
+   BOUTONS ACTIONS
+=========================== */
+
+#edit-project,
+#save-edit{
+    background:#ADD0FF;
+    color:#0B1120;
+}
+
+#edit-project:hover,
+#save-edit:hover{
+    background:white;
+    transform:translateY(-3px);
+}
+
+#delete-project,
+#confirm-delete{
+    background:#1E293B;
+    color:#FF8A8A;
+    border:1px solid #FF8A8A;
+}
+
+#delete-project:hover,
+#confirm-delete:hover{
+    background:#FF8A8A;
+    color:#0B1120;
+}
+
+/* ===========================
+   BOUTON GÉRER
+=========================== */
+
+.manage-button{
+    align-self:flex-end;
+
+    background:#ADD0FF;
+    color:#0B1120;
+
+    border:none;
+    border-radius:15px;
+
+    padding:16px 30px;
+
+    font-size:17px;
+    font-weight:700;
+
+    cursor:pointer;
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    box-shadow:0 10px 30px rgba(173,208,255,.25);
+
+    transition:.3s;
+}
+
+.manage-button:hover{
+    background:white;
+    transform:translateY(-5px);
+    box-shadow:0 15px 40px rgba(173,208,255,.35);
+}
+
+.manage-button:active{
+    transform:scale(.96);
+}

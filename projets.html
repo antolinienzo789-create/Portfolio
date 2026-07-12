@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio - Projets</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<section class="main-content">
+
+
+    <nav class="sidebar">
+
+
+        <div class="logo">
+
+            <p class="logo-just">Enzo</p>
+
+            <p class="logo-follow">.dev</p>
+
+        </div>
+
+
+        <hr>
+
+
+        <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="cours.html">Cours</a></li>
+                <li><a class="active" href="projets.html">Projets</a></li>
+            </ul>
+            <hr>
+            <div class="auth-buttons">
+
+    <button id="login-button">
+        Se connecter
+    </button>
+
+    <button id="signup-button">
+        Créer un compte
+    </button>
+
+    <button id="logout-button" style="display:none;">
+        Se déconnecter
+    </button>
+
+</div>
+
+    </nav>
+
+    <div class="content">
+
+
+        <div class="project-page">
+
+
+            <div class="project-header">
+
+
+                <h1>
+                    Mes projets
+                </h1>
+
+
+                <p>
+                    Découvrez mes créations et mes expériences .
+                </p>
+
+
+            </div>
+
+
+
+            <div id="projects-grid" class="projects-grid">
+
+
+                <!-- Les projets apparaîtront ici -->
+
+
+            </div>
+
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+<!-- OVERLAY AUTH -->
+
+<div class="overlay" id="auth-overlay"></div>
+
+
+<!-- POPUP CONNEXION -->
+
+<div class="course-modal" id="login-modal">
+
+    <h2>
+        Se connecter
+    </h2>
+
+
+    <input 
+    id="login-email"
+    class="course-input"
+    placeholder="Email">
+
+
+    <input 
+    id="login-password"
+    class="course-input"
+    type="password"
+    placeholder="Mot de passe">
+
+
+    <button class="course-button" id="login-submit">
+        Se connecter
+    </button>
+
+
+</div>
+
+
+
+<!-- POPUP CREATION COMPTE -->
+
+<div class="course-modal" id="signup-modal">
+
+    <h2>
+        Créer un compte
+    </h2>
+
+
+    <input 
+    id="signup-email"
+    class="course-input"
+    placeholder="Email">
+
+
+    <input 
+    id="signup-password"
+    class="course-input"
+    type="password"
+    placeholder="Mot de passe">
+
+
+    <button class="course-button" id="signup-submit">
+        Créer mon compte
+    </button>
+
+
+</div>
+
+    <!-- Overlay -->
+<div id="logout-overlay" class="overlay"></div>
+
+<!-- Popup Déconnexion -->
+<div id="logout-modal" class="course-modal">
+
+    <h2>Se déconnecter</h2>
+
+    <p>
+        Êtes-vous sûr de vouloir vous déconnecter ?
+    </p>
+
+    <div class="modal-footer">
+
+        <button id="cancel-logout" class="cancel-course">
+            Annuler
+        </button>
+
+        <button id="confirm-logout">
+            Se déconnecter
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<button id="open-project-modal" class="floating-button">
+    + Ajouter un projet
+</button>
+
+
+
+<div class="overlay" id="project-overlay"></div>
+
+
+<div class="course-modal" id="project-modal">
+
+
+    <h2 class="project-modal-title">
+        Nouveau projet
+    </h2>
+
+
+    <input 
+    class="course-input"
+    id="project-title"
+    placeholder="Nom du projet">
+
+
+    <input 
+    class="course-input"
+    id="project-tech"
+    placeholder="Technologies utilisées">
+
+
+    <textarea 
+    class="course-input course-textarea"
+    id="project-description"
+    placeholder="Description du projet"></textarea>
+
+
+    <input 
+    class="course-input"
+    id="project-link"
+    placeholder="Lien du projet">
+
+
+    <button 
+    class="course-button"
+    id="save-project">
+
+        Ajouter
+
+    </button>
+
+
+    <button 
+    class="course-button cancel-course"
+    id="cancel-project">
+
+        Annuler
+
+    </button>
+
+
+</div>
+
+<!-- IA -->
+
+<button id="ai-button" class="ai-button">
+    🤖
+</button>
+
+<div id="ai-overlay"></div>
+
+<div id="ai-modal" class="ai-modal">
+
+    <div class="ai-header">
+
+        <h2>🤖 Assistant IA</h2>
+
+        <p>Toujours prêt à t'aider</p>
+
+    </div>
+
+    <div id="ai-messages" class="ai-messages">
+
+        <div class="ai-message ai">
+            Bonjour 👋 Je suis ton assistant IA. Pose-moi une question !
+        </div>
+
+    </div>
+
+    <div class="ai-input-zone">
+
+        <input
+            id="ai-input"
+            type="text"
+            placeholder="Pose ta question...">
+
+        <button id="send-ai">
+            ➜
+        </button>
+
+    </div>
+
+</div>
+
+
+    <script type="module" src="auth.js"></script>
+    <script type="module" src="projets.js"></script>
+    <script type="module" src="ia.js"></script>
+
+</body>
+
+</html>

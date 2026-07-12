@@ -1,0 +1,260 @@
+/* ===========================
+   BOUTONS D'AUTHENTIFICATION
+=========================== */
+
+.auth-buttons{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    padding:20px;
+
+    margin-top:auto;
+
+}
+
+.auth-buttons button{
+
+    background:#ADD0FF;
+
+    color:#0B1120;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:14px 20px;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+.auth-buttons button:hover{
+
+    background:white;
+
+    transform:translateX(8px);
+
+}
+
+/* BOUTON CRÉER UN COMPTE */
+
+#signup-button{
+
+    background:#1E293B;
+
+    color:#ADD0FF;
+
+    border:1px solid #ADD0FF;
+
+}
+
+#signup-button:hover{
+
+    background:#ADD0FF;
+
+    color:#0B1120;
+
+}
+
+/* BOUTON DÉCONNEXION */
+
+#logout-button{
+
+    background:#1E293B;
+
+    color:#FF8A8A;
+
+    border:1px solid #FF8A8A;
+
+}
+
+#logout-button:hover{
+
+    background:#FF8A8A;
+
+    color:#0B1120;
+
+}
+
+/* OVERLAY DE DECONNEXION */
+#logout-overlay{
+
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,.65);
+    backdrop-filter: blur(8px);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: .3s;
+
+    z-index: 3000;
+
+}
+
+#logout-overlay.active{
+
+    opacity: 1;
+    visibility: visible;
+
+}
+
+/* POPUP */
+#logout-modal{
+
+    position: fixed;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%) scale(.9);
+
+    width: 430px;
+    max-width: 90%;
+
+    background: #111827;
+
+    border: 1px solid #334155;
+    border-radius: 22px;
+
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    box-shadow: 0 20px 50px rgba(0,0,0,.5);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: .3s;
+
+    z-index: 3001;
+
+}
+
+#logout-modal.active{
+
+    opacity: 1;
+    visibility: visible;
+
+    transform: translate(-50%, -50%) scale(1);
+
+}
+
+/* TITRE */
+
+#logout-modal h2{
+
+    margin: 0;
+
+    color: white;
+
+    font-size: 28px;
+
+    text-align: center;
+
+}
+
+/* TEXTE */
+
+#logout-modal p{
+
+    margin: 0;
+
+    color: #94A3B8;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+    text-align: center;
+
+}
+
+/* BOUTONS */
+
+#logout-modal .modal-footer{
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-top: 10px;
+
+}
+
+#cancel-logout{
+
+    background:#1E293B;
+
+    color:#94A3B8;
+
+    border:1px solid transparent;
+
+    border-radius:12px;
+
+    padding:15px 25px;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+#cancel-logout:hover{
+
+    background:#334155;
+
+    color:white;
+
+}
+
+#confirm-logout{
+
+    background:#1E293B;
+
+    color:#FF8A8A;
+
+    border:1px solid #FF8A8A;
+
+    border-radius:12px;
+
+    padding:15px 25px;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+#confirm-logout:hover{
+
+    background:#FF8A8A;
+
+    color:#0B1120;
+
+}

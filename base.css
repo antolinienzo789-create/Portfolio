@@ -1,0 +1,27 @@
+body{
+    margin: 0;
+    background-color: #0B1120;
+    font-family: Inter, sans-serif;
+    overflow-x: hidden;
+}
+
+/* CONTENU PRINCIPAL */
+.main-content{
+    display: flex;
+    flex-direction: row;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    color: #ADD0FF;
+}
+
+/* LIENS GLOBAUX */
+a{
+    text-decoration: none;
+    color: #94A3B8;
+}

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Cours</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="main-content">
+
+        <nav class="sidebar">
+
+            <div class="logo">
+                <p class="logo-just">Enzo</p>
+                <p class="logo-follow">.dev</p>
+            </div>
+
+            <hr>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a class="active"  href="cours.html">Cours</a></li>
+                <li><a href="projets.html">Projets</a></li>
+            </ul>
+            <hr>
+            <div class="auth-buttons">
+
+    <button id="login-button">
+        Se connecter
+    </button>
+
+    <button id="signup-button">
+        Créer un compte
+    </button>
+
+    <button id="logout-button" style="display:none;">
+        Se déconnecter
+    </button>
+
+</div>
+
+        </nav>
+
+        <main class="content">
+
+            <div class="courses-header">
+
+                <h1>Mes cours</h1>
+
+                 <p>
+                    Découvrez mes cours enregistrer en ligne .
+                </p>
+
+                <button id="open-modal" class="floating-button">
+                    + Ajouter un cours
+                </button>
+
+                </button>
+
+            </div>
+
+            <div id="courses-grid">
+
+                <!-- Les cartes seront ajoutées ici -->
+
+            </div>
+
+        </main>
+
+    </section>
+
+    <!-- OVERLAY AUTH -->
+
+<div class="overlay" id="auth-overlay"></div>
+
+
+<!-- POPUP CONNEXION -->
+
+<div class="course-modal" id="login-modal">
+
+    <h2>
+        Se connecter
+    </h2>
+
+
+    <input 
+    id="login-email"
+    class="course-input"
+    placeholder="Email">
+
+
+    <input 
+    id="login-password"
+    class="course-input"
+    type="password"
+    placeholder="Mot de passe">
+
+
+    <button class="course-button" id="login-submit">
+        Se connecter
+    </button>
+
+
+</div>
+
+
+
+<!-- POPUP CREATION COMPTE -->
+
+<div class="course-modal" id="signup-modal">
+
+    <h2>
+        Créer un compte
+    </h2>
+
+
+    <input 
+    id="signup-email"
+    class="course-input"
+    placeholder="Email">
+
+
+    <input 
+    id="signup-password"
+    class="course-input"
+    type="password"
+    placeholder="Mot de passe">
+
+
+    <button class="course-button" id="signup-submit">
+        Créer mon compte
+    </button>
+
+
+</div>
+
+    <!-- Overlay -->
+<div id="logout-overlay" class="overlay"></div>
+
+<!-- Popup Déconnexion -->
+<div id="logout-modal" class="course-modal">
+
+    <h2>Se déconnecter</h2>
+
+    <p>
+        Êtes-vous sûr de vouloir vous déconnecter ?
+    </p>
+
+    <div class="modal-footer">
+
+        <button id="cancel-logout" class="cancel-course">
+            Annuler
+        </button>
+
+        <button id="confirm-logout">
+            Se déconnecter
+        </button>
+
+    </div>
+
+</div>
+
+    <!-- OVERLAY -->
+
+    <div id="overlay"></div>
+
+
+
+    <!-- POPUP -->
+
+    <div id="course-modal">
+
+        <div class="modal-header">
+
+            <h2>Nouveau cours</h2>
+
+        </div>
+
+        <div class="modal-body">
+
+            <input
+                type="text"
+                id="course-title"
+                placeholder="Nom du cours">
+
+            <input
+                type="text"
+                id="course-category"
+                placeholder="Thème / Catégorie">
+
+            <textarea
+                id="course-content"
+                placeholder="Écris ton cours ici..."></textarea>
+
+        </div>
+
+        <div class="modal-footer">
+
+            <button class="course-button" id="save-course">
+                Ajouter
+            </button>
+
+            <button class="course-button cancel-course" id="cancel-course">
+                Annuler
+        </button>
+
+        </div>
+
+    </div>
+
+    <!-- Overlay -->
+<div id="logout-overlay" class="overlay"></div>
+
+<!-- Popup Déconnexion -->
+<div id="logout-modal" class="course-modal">
+
+    <h2>Se déconnecter</h2>
+
+    <p>
+        Êtes-vous sûr de vouloir vous déconnecter de votre compte ?
+    </p>
+
+    <div class="modal-footer">
+
+        <button id="cancel-logout" class="cancel-course">
+            Annuler
+        </button>
+
+        <button id="confirm-logout">
+            Se déconnecter
+        </button>
+
+    </div>
+
+</div>
+
+<!-- IA -->
+
+<button id="ai-button" class="ai-button">
+    🤖
+</button>
+
+<div id="ai-overlay"></div>
+
+<div id="ai-modal" class="ai-modal">
+
+    <div class="ai-header">
+
+        <h2>🤖 Assistant IA</h2>
+
+        <p>Toujours prêt à t'aider</p>
+
+    </div>
+
+    <div id="ai-messages" class="ai-messages">
+
+        <div class="ai-message ai">
+            Bonjour 👋 Je suis ton assistant IA. Pose-moi une question !
+        </div>
+
+    </div>
+
+    <div class="ai-input-zone">
+
+        <input
+            id="ai-input"
+            type="text"
+            placeholder="Pose ta question...">
+
+        <button id="send-ai">
+            ➜
+        </button>
+
+    </div>
+
+</div>
+
+    <script type="module" src="auth.js"></script>
+    <script type="module" src="cours.js"></script>
+    <script type="module" src="ia.js"></script>
+
+</body>
+
+</html>

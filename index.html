@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Acceuil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="main-content">
+        <nav class="sidebar">
+            <div class="logo">
+                <p class="logo-just">Enzo</p>
+                <p class="logo-follow">.dev</p>
+            </div>
+            <hr>
+            <ul class="nav-links">
+                <li><a class="active" href="index.html">Accueil</a></li>
+                <li><a href="cours.html">Cours</a></li>
+                <li><a href="projets.html">Projets</a></li>
+            </ul>
+            <hr>
+            <div class="auth-buttons">
+
+    <button id="login-button">
+        Se connecter
+    </button>
+
+    <button id="signup-button">
+        Créer un compte
+    </button>
+
+    <button id="logout-button" style="display:none;">
+        Se déconnecter
+    </button>
+
+</div>
+        </nav>
+
+        <div class="content">
+            <div class="home-container">
+
+
+    <div class="home-header">
+
+        <h1>
+            Bienvenue sur mon portfolio
+        </h1>
+
+        <p>
+            Mon espace personnel pour suivre mes apprentissages,
+            mes cours et mes projets de développement.
+        </p>
+
+    </div>
+
+
+
+    <div class="home-cards">
+
+
+        <div class="home-card">
+
+            <h2>
+                Cours
+            </h2>
+
+            <p>
+                Retrouvez mes notes et mes apprentissages.
+            </p>
+
+            <a href="cours.html">
+                Voir les cours →
+            </a>
+
+        </div>
+
+
+
+        <div class="home-card">
+
+            <h2>
+                Projets
+            </h2>
+
+            <p>
+                Découvrez mes créations et mes expériences.
+            </p>
+
+            <a href="projets.html">
+                Voir les projets →
+            </a>
+
+        </div>
+
+
+
+        <div class="home-card">
+
+            <h2>
+                Progression
+            </h2>
+
+            <p>
+                Suivez mon évolution dans le développement.
+            </p>
+
+            <a href="#">
+                En savoir plus →
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+
+</div>
+
+
+
+    <div class="about-home">
+
+
+        <h2>
+            À quoi sert ce portfolio ?
+        </h2>
+
+
+        <p>
+            Ce portfolio me permet de garder une trace de mes apprentissages,
+            d'organiser mes connaissances et de présenter mes créations.
+        </p>
+
+
+    </div>
+
+
+</div>
+</section>
+
+<!-- OVERLAY AUTH -->
+
+<div class="overlay" id="auth-overlay"></div>
+
+
+<!-- POPUP CONNEXION -->
+
+<div class="course-modal" id="login-modal">
+
+    <h2>
+        Se connecter
+    </h2>
+
+
+    <input 
+    id="login-email"
+    class="course-input"
+    placeholder="Email">
+
+
+    <input 
+    id="login-password"
+    class="course-input"
+    type="password"
+    placeholder="Mot de passe">
+
+
+    <button class="course-button" id="login-submit">
+        Se connecter
+    </button>
+
+
+</div>
+
+
+
+<!-- POPUP CREATION COMPTE -->
+
+<div class="course-modal" id="signup-modal">
+
+    <h2>
+        Créer un compte
+    </h2>
+
+
+    <input 
+    id="signup-email"
+    class="course-input"
+    placeholder="Email">
+
+
+    <input 
+    id="signup-password"
+    class="course-input"
+    type="password"
+    placeholder="Mot de passe">
+
+
+    <button class="course-button" id="signup-submit">
+        Créer mon compte
+    </button>
+
+
+</div>
+
+    <!-- Overlay -->
+<div id="logout-overlay" class="overlay"></div>
+
+<!-- Popup Déconnexion -->
+<div id="logout-modal" class="course-modal">
+
+    <h2>Se déconnecter</h2>
+
+    <p>
+        Êtes-vous sûr de vouloir vous déconnecter ?
+    </p>
+
+    <div class="modal-footer">
+
+        <button id="cancel-logout" class="cancel-course">
+            Annuler
+        </button>
+
+        <button id="confirm-logout">
+            Se déconnecter
+        </button>
+
+    </div>
+
+</div>
+
+<!-- IA -->
+
+<button id="ai-button" class="ai-button">
+    🤖
+</button>
+
+<div id="ai-overlay"></div>
+
+<div id="ai-modal" class="ai-modal">
+
+    <div class="ai-header">
+
+        <h2>🤖 Assistant IA</h2>
+
+        <p>Toujours prêt à t'aider</p>
+
+    </div>
+
+    <div id="ai-messages" class="ai-messages">
+
+        <div class="ai-message ai">
+            Bonjour 👋 Je suis ton assistant IA. Pose-moi une question !
+        </div>
+
+    </div>
+
+    <div class="ai-input-zone">
+
+        <input
+            id="ai-input"
+            type="text"
+            placeholder="Pose ta question...">
+
+        <button id="send-ai">
+            ➜
+        </button>
+
+    </div>
+
+</div>
+
+    <script type="module" src="auth.js"></script>
+    <script type="module" src="ia.js"></script>
+
+</body>
+</html>
